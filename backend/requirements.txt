@@ -1,0 +1,6 @@
+flask
+yfinance
+pandas
+newsapi-python
+textblob
+ta
